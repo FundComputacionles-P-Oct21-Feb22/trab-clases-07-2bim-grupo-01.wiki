@@ -5,7 +5,7 @@
 
 Las metodologías de software son un conjunto de técnicas y métodos organizativos que se aplican para diseñar soluciones de software informático. Todas ellas se engloban en una metodología de desarrollo que permite organizar el trabajo de la forma mas ordenada posible.
 El trabajo con una metodología de desarrollo de software permite reducir el nivel de dificultad de organizar las tareas, agilizar el proceso y mejorar el resultado final de las aplicaciones a desarrollar.
-En la actualidad se puede diferenciar dos grandes grupos de metodólogas de desarrollo de software las agiles y las tradicionales.
+En la actualidad se puede diferenciar dos grandes grupos de metodologías de desarrollo de software las agiles y las tradicionales.
 
 ## Metodología de desarrollo de software tradicionales
 
