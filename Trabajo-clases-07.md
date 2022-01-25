@@ -1,7 +1,7 @@
 ## Grupo 01 - Francisco Estrada -- Pablo Costa 
 
 # Metodologías de desarrollo de software
-## ¿Qué son las metodólogas de software?
+## ¿Qué son las metodologías de software?
 
 Las metodologías de software son un conjunto de técnicas y métodos organizativos que se aplican para diseñar soluciones de software informático. Todas ellas se engloban en una metodología de desarrollo que permite organizar el trabajo de la forma mas ordenada posible.
 El trabajo con una metodología de desarrollo de software permite reducir el nivel de dificultad de organizar las tareas, agilizar el proceso y mejorar el resultado final de las aplicaciones a desarrollar.
